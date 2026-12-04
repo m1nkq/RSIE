@@ -23,7 +23,7 @@ Our analysis focuses on:
 - Regional differences in accident severity.
 - Differences between accident types and road characteristics.
 
-We use descriptive statistics, exploratory data analysis (EDA) and data visualisation rather than predictive machine learning models. For the final project, we also plan to calculate confidence intervals, perform statistical tests and compare fatal accident proportions under similar road conditions to better understand how reliable our findings are.
+We use descriptive statistics, exploratory data analysis (EDA) and data visualisation to identify patterns in road accident data. We also calculate confidence intervals, perform statistical tests and use logistic regression to examine the relationships between weather, lighting, road type and fatal accident outcomes. Our goal is to better understand these relationships rather than predict future accidents.
 
 ## Dataset
 
